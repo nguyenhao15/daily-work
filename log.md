@@ -1,5 +1,8 @@
 ### 2026-12-05
 
+- 20:44:46 | PowerPlatformAuthority
+  → Add new workflows and update existing ones for Authority Space App - Introduced new connection references for content conversion and Microsoft Forms in Customizations.xml. - Added new workflows:   - ASA_AUTOINVITEUSERTOSG_ALL_USERGROUPWHENHASNEWREQU   - ASA_GET_REGISTERY_ACCESS_APP   - ASA_GIVE_ACCESS_TO_APP - Updated existing workflows to set StateCode to 0 and StatusCode to 1 for better workflow management. - Added new RootComponents in Solution.xml for the new workflows. - Updated GETAPPVERSION and GETENVVALUEFROMPOWERAPP workflows to reflect the new state and status codes. 
+
 - 17:30:03 | PowerPlatformAuthority
   → Add new workflows and environment variable definitions for AuthoritySpaceApp - Created workflow for updating tickets: APA_UPDATE_TICKET. - Added workflow to get application version: GETAPPVERSION. - Introduced workflow to retrieve environment value from Power App: GETENVVALUEFROMPOWERAPP. - Defined environment variable for new environment: new_ENV. - Added environment variable definitions for various SharePoint lists including:   - space_VersionControlList   - space_buList   - space_businessUnitSite   - space_configList   - space_list_Department   - space_roomLists   - space_securityGroupList   - space_staffList   - space_staffSite   - space_version_AuthApp 
 
