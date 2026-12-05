@@ -1,3 +1,10 @@
+### 2026-12-05
+
+- 17:30:03 | PowerPlatformAuthority
+  → Add new workflows and environment variable definitions for AuthoritySpaceApp - Created workflow for updating tickets: APA_UPDATE_TICKET. - Added workflow to get application version: GETAPPVERSION. - Introduced workflow to retrieve environment value from Power App: GETENVVALUEFROMPOWERAPP. - Defined environment variable for new environment: new_ENV. - Added environment variable definitions for various SharePoint lists including:   - space_VersionControlList   - space_buList   - space_businessUnitSite   - space_configList   - space_list_Department   - space_roomLists   - space_securityGroupList   - space_staffList   - space_staffSite   - space_version_AuthApp 
+
+---
+
 ### 2026-11-29
 
 - 13:04:49 | mindx
