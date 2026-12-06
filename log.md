@@ -1,5 +1,8 @@
 ### 2026-12-06
 
+- 17:49:30 | PowerPlatformAuthority
+  → Update Authority Space App workflows and metadata for improved functionality and versioning 
+
 - 17:11:54 | PowerPlatformAuthority
   → Refactor workflows and update JSON configurations for improved user search functionality - Updated the JSON configuration for the AuthoritySpaceApp Canvas app to remove redundant entries and ensure proper formatting. - Modified the APA_ADDTONEWSTAFF workflow to enhance user search capabilities by integrating a new "Search_for_users" action and removing the deprecated "Get_user_profile" action. - Adjusted the ASA_GET_REGISTERY_ACCESS_APP workflow to swap connection references and streamline email retrieval processes. - Enhanced the ASA_GIVE_ACCESS_TO_APP workflow to utilize the new user search functionality, ensuring accurate group membership checks based on user email. 
 
