@@ -1,5 +1,8 @@
 ### 2026-12-06
 
+- 19:23:46 | PowerPlatformAuthority
+  → feat: Update app version and tags in space_authorityspaceapp metadata; modify additional URIs and binary file 
+
 - 19:10:53 | PowerPlatformAuthority
   → fix: Update workflow state and status codes for improved functionality 
 
