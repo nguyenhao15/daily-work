@@ -1,3 +1,10 @@
+### 2026-12-10
+
+- 05:35:00 | SiteOperation
+  → Add new environment variable definitions and values for WorkingBusiness, so_Attachments, so_ShiftRequest, so_WorkingShift, so_criteriaMaster, so_criteriaVersion, so_submissionDetails, and so_submissions 
+
+---
+
 ### 2026-12-09
 
 - 22:35:12 | SiteOperation
