@@ -1,5 +1,8 @@
 ### 2026-12-09
 
+- 21:39:42 | SiteOperation
+  → Add new workflows and environment variable definitions for SharePoint integration - Created workflow SUT_GETAPPVERSION to retrieve application version from SharePoint. - Created workflow SUT_GETENVVALUEFROMPOWERAPP to fetch environment values from Power Apps. - Added environment variable definitions for SharePoint site URLs and related configurations. - Introduced new environment variable definitions for BookingSlots, BookingTickets, UsingLogs, and SecurityGroups. - Defined environment variables for version control and request configurations. - Established environment variable definitions for staff and operational sites. - Updated environment variable values to reflect the latest configurations. 
+
 - 21:39:14 | SiteOperation
   → first commit 
 
