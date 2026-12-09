@@ -1,5 +1,8 @@
 ### 2026-12-09
 
+- 22:35:12 | SiteOperation
+  → Add new skills for Power Apps and Power Automate; remove deprecated skills and add documentation - Introduced new skills for Power Apps Canvas MCP, Power Apps Canvas Responsive, and Power Automate Flow Engineering with detailed usage instructions. - Removed deprecated skills related to data source management, flow browsing, flow building, and canvas app configuration. - Added .gitignore file to exclude build artifacts, logs, and sensitive information. - Created CLAUDE.md for agent instructions and guidelines. - Added criteria evaluation architecture documentation detailing SharePoint list structures and JSON handling for the Site Operation module. 
+
 - 21:39:42 | SiteOperation
   → Add new workflows and environment variable definitions for SharePoint integration - Created workflow SUT_GETAPPVERSION to retrieve application version from SharePoint. - Created workflow SUT_GETENVVALUEFROMPOWERAPP to fetch environment values from Power Apps. - Added environment variable definitions for SharePoint site URLs and related configurations. - Introduced new environment variable definitions for BookingSlots, BookingTickets, UsingLogs, and SecurityGroups. - Defined environment variables for version control and request configurations. - Established environment variable definitions for staff and operational sites. - Updated environment variable values to reflect the latest configurations. 
 
