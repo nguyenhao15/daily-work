@@ -1,5 +1,8 @@
 ### 2026-12-10
 
+- 22:09:07 | SiteOperation
+  → Update shift management documentation and flows - Enhanced `canvas-app.md` to include new functionalities for shift registration and management, including the addition of `scrShiftOverview` and `scrShiftSchedule` screens. - Updated data model in `data-model.md` to reflect changes in `ShiftRequest` structure, including the introduction of `requestType` and modifications to `status`. - Revised flow documentation in `flows.md` to clarify the new batch scheduling process, including the separation of preview and commit phases in shift management. 
+
 - 05:35:00 | SiteOperation
   → Add new environment variable definitions and values for WorkingBusiness, so_Attachments, so_ShiftRequest, so_WorkingShift, so_criteriaMaster, so_criteriaVersion, so_submissionDetails, and so_submissions 
 
