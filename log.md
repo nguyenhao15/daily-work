@@ -1,5 +1,8 @@
 ### 2026-12-12
 
+- 17:14:09 | SiteOperation
+  → feat: Update workflows and environment variable definitions - Added new workflow for getting submission attachments (SO-GetSubmissionAttachment). - Added new workflow for uploading submission attachments (SO-UploadSubmissionAttachment). - Updated existing workflows to improve date handling and metadata. - Added new environment variable definitions for criteria categories, tags, and subcategories. - Removed unnecessary missing dependencies in Solution.xml. - Updated metadata for actions in workflows to ensure proper operation tracking. 
+
 - 10:03:19 | SiteOperation
   → Refactor workflows to enhance variable initialization and error handling - Updated variable initialization actions in SO-Child-CommitShifts to ensure proper execution order. - Improved error filtering and response handling in SO-Child-CommitShifts. - Adjusted required fields in SO-Child-GetStaff and SO-Child-UpdateRequests to streamline input validation. - Enhanced condition expressions in SO-Child-SendShiftEmail and SO-Child-UpdateRequests for better clarity and performance. - Added metadata to various actions across workflows for improved traceability. - Refined JSON body structures in SO-ShiftBatchCommit and SO-ShiftBatchPreview for consistency. - Updated response schemas in SO-ShiftBatchPreview and SO-SingleShiftNotification to include additional properties. 
 
