@@ -1,5 +1,8 @@
 ### 2026-12-12
 
+- 17:43:24 | SiteOperation
+  → Refactor SO-UploadSubmissionAttachment workflow: - Reordered parameters for consistency. - Removed unnecessary runAfter properties from Compose actions. - Updated Upload_File_SP action to include host details. - Added Update_File_Metadata action to update file metadata after upload. - Enhanced response structure for both success and error cases. - Set templateName to null for clarity. 
+
 - 17:14:09 | SiteOperation
   → feat: Update workflows and environment variable definitions - Added new workflow for getting submission attachments (SO-GetSubmissionAttachment). - Added new workflow for uploading submission attachments (SO-UploadSubmissionAttachment). - Updated existing workflows to improve date handling and metadata. - Added new environment variable definitions for criteria categories, tags, and subcategories. - Removed unnecessary missing dependencies in Solution.xml. - Updated metadata for actions in workflows to ensure proper operation tracking. 
 
