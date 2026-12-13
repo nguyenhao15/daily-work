@@ -1,5 +1,8 @@
 ### 2026-12-13
 
+- 23:07:32 | PowerPlatformAuthority
+  → Refactor workflows for improved error handling and email notifications - Updated APA_ASSIGN_TO_BU workflow to streamline business unit checks and email alerts for not found scenarios. - Enhanced APA_UPDATE_TICKET workflow with better handling of authority levels and security group assignments. - Introduced conditional checks for empty inputs and added metadata for tracking. - Improved email formatting and recipient handling for success and failure notifications. 
+
 - 15:54:53 | SiteOperation
   → Add workflows for task assignment and daily reminders - Created SO-AssignTaskCreated workflow to handle task assignments, including email notifications to relevant staff. - Implemented SO-DailyTaskReminder workflow to send daily reminders for open tasks, including email notifications with task details. - Added environment variable definitions and values for business unit and assignment lists to support the workflows. - Included XML definitions for the new workflows and environment variables to ensure proper integration with SharePoint and Office 365 services. 
 
