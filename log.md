@@ -1,5 +1,8 @@
 ### 2026-12-13
 
+- 15:54:53 | SiteOperation
+  → Add workflows for task assignment and daily reminders - Created SO-AssignTaskCreated workflow to handle task assignments, including email notifications to relevant staff. - Implemented SO-DailyTaskReminder workflow to send daily reminders for open tasks, including email notifications with task details. - Added environment variable definitions and values for business unit and assignment lists to support the workflows. - Included XML definitions for the new workflows and environment variables to ensure proper integration with SharePoint and Office 365 services. 
+
 - 12:05:02 | SiteOperation
   → Update space_spaceoperationsystem_9c888_DocumentUri.msapp with new binary changes 
 
