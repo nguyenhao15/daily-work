@@ -1,3 +1,10 @@
+### 2026-12-13
+
+- 09:05:57 | SiteOperation
+  → feat: Update environment variables and workflows for shift management - Modified Solution.xml to set ShippingMethodCode to nil and added missing dependencies for new_ENV and space_configSite. - Enhanced SO-Child-SendShiftEmail workflow to include environment variable checks and conditional email sending based on environment. - Updated default value for environment variable space_shiftManagerPosition from X-001-04 to X-001-03. - Added new environment variable definition for space_so_developerMail with default value xspace@mindx.com.vn. 
+
+---
+
 ### 2026-12-12
 
 - 17:43:24 | SiteOperation
