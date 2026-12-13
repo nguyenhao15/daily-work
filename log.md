@@ -1,5 +1,8 @@
 ### 2026-12-13
 
+- 10:28:30 | SiteOperation
+  → Refactor submission handling and update workflow responses - Updated .gitignore to allow canvas*-src directories. - Revised criteria evaluation architecture in documentation for clarity and added new submission rules. - Incremented app version in CanvasApp metadata. - Enhanced GetSubmissionAttachment workflow to handle file content more robustly. - Added new Respond_OK action in UploadSubmissionAttachment workflow to return detailed response after file upload. - Adjusted file creation parameters in UploadSubmissionAttachment workflow for improved functionality. 
+
 - 09:05:57 | SiteOperation
   → feat: Update environment variables and workflows for shift management - Modified Solution.xml to set ShippingMethodCode to nil and added missing dependencies for new_ENV and space_configSite. - Enhanced SO-Child-SendShiftEmail workflow to include environment variable checks and conditional email sending based on environment. - Updated default value for environment variable space_shiftManagerPosition from X-001-04 to X-001-03. - Added new environment variable definition for space_so_developerMail with default value xspace@mindx.com.vn. 
 
