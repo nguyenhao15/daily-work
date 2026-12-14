@@ -1,5 +1,8 @@
 ### 2026-12-14
 
+- 20:38:42 | SiteOperation
+  → Refactor SITEOPERTION solution and workflows - Updated Solution.xml to change the description of the solution and set shipping method codes. - Modified workflow state and status codes for SO - Assign Task Created, SO - Assign Task Completed, and SO - Daily Task Reminder. - Improved Vietnamese translations in the SO - Child - Send Shift Email workflow. - Removed obsolete environment variable definitions and values for space_VersionControlList, space_buList, space_configList, space_securityGroupList, and space_staffList. - Added new environment variable definition for space_list_so_siteConfigItemList. - Updated display names for environment variable definitions related to assignment lists. 
+
 - 05:20:55 | PowerPlatformAuthority
   → Add missing dependencies and update JSON configuration - Updated the JSON configuration file for the Authority Space App to ensure proper formatting by adding a newline at the end of the file. - Modified the Solution.xml to include a new missing dependency for the environment variable "space_list_contact" required by the Authority Space App. - Noted a binary change in the DocumentUri.msapp file, indicating updates to the app's binary resources. 
 
