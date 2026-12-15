@@ -1,5 +1,8 @@
 ### 2026-12-16
 
+- 05:58:28 | AssetManagement
+  → Add new skills for managing Power Automate flows and debugging - Introduced `create-flow` skill for guided flow creation with validation and environment management. - Added `debug-flow` skill to assist users in diagnosing and troubleshooting failed flow runs. - Implemented `diagnose-flow` skill for deep autonomous diagnosis of specific failed flow runs. - Created `manage-flows` skill for comprehensive flow lifecycle management, including publishing, testing, and batch operations. - Established symlinks in `.claude/skills/` for all new skills to ensure standalone functionality. - Updated `CLAUDE.md` with asset management instructions and rules for Canvas Apps and Power Automate standards. 
+
 - 05:54:58 | AssetManagement
   → Add new workflows and environment variable definitions for asset management - Created workflow for maintaining asset properties: [MA] - MaintainceUpdate_AssetProps - Created workflow for adding new assets: [MA] - NewAssetAddingFlow - Created workflow for retrieving product data: [MA] Get_ProductData - Added environment variable definitions for various asset-related lists including:   - list_AssetCate   - list_AssetItemRecords   - list_AttachmentLibrary   - list_AttributeList   - list_InventoryList   - list_ItemInfomation   - list_Orderinfomation   - list_ProductAttributes   - list_PurchasingList   - list_RepairationProblem   - list_RepairationRequest   - list_Supplier   - list_TransferRecords   - list_TransportRecords   - list_ValueAttributeType   - site_AssetInfomation   - site_AssetManagement   - site_MaintenanceRequest 
 
