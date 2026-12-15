@@ -1,5 +1,8 @@
 ### 2026-12-16
 
+- 05:54:58 | AssetManagement
+  → Add new workflows and environment variable definitions for asset management - Created workflow for maintaining asset properties: [MA] - MaintainceUpdate_AssetProps - Created workflow for adding new assets: [MA] - NewAssetAddingFlow - Created workflow for retrieving product data: [MA] Get_ProductData - Added environment variable definitions for various asset-related lists including:   - list_AssetCate   - list_AssetItemRecords   - list_AttachmentLibrary   - list_AttributeList   - list_InventoryList   - list_ItemInfomation   - list_Orderinfomation   - list_ProductAttributes   - list_PurchasingList   - list_RepairationProblem   - list_RepairationRequest   - list_Supplier   - list_TransferRecords   - list_TransportRecords   - list_ValueAttributeType   - site_AssetInfomation   - site_AssetManagement   - site_MaintenanceRequest 
+
 - 05:54:38 | AssetManagement
   → first commit 
 
