@@ -1,3 +1,10 @@
+### 2026-12-17
+
+- 18:36:02 | AssetManagement
+  → Enhance Canvas App UI standards and component specs with new guidelines for clickable gallery items and overlays; update .gitignore to exclude MindX Asset files. 
+
+---
+
 ### 2026-12-16
 
 - 05:58:28 | AssetManagement
