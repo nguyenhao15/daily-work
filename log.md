@@ -1,5 +1,8 @@
 ### 2026-12-17
 
+- 22:21:35 | AssetManagement
+  → Add new workflows and update existing ones for asset management - Created new workflow for Maintenance Assign Calendar (MA-MaintenanceAssignCalendar). - Updated New Asset Adding Flow (MA-NewAssetAddingFlow) to use parameters for SharePoint site and list IDs. - Introduced new workflow for Repair Request Created Mail (MA-RepairRequestCreatedMail) with detailed email actions. - Added XML data definitions for the new Repair Request workflow. - Updated Get Product Data workflow (MAGet_ProductData) to utilize parameters for SharePoint site and list IDs. - Added environment variable definitions for Item Group and Maintenance Assign List. - Updated Supplier environment variable to reference the correct site. 
+
 - 18:37:15 | AssetManagement
   → Merge branch 'main' of https://github.com/nguyenhao15/AssetManagementPowerApps 
 
