@@ -1,5 +1,8 @@
 ### 2026-12-18
 
+- 21:39:47 | PaymentTracking
+  → Add new workflows and environment variable definitions for Payment Tracking System - Created workflow PTA_Get_CustomerDB with associated JSON and XML files. - Added workflow PTA_NewDiscountApprpove_Noti with JSON and XML definitions. - Introduced multiple environment variable definitions for various entities including:   - space_pta_list_App_Version   - space_pta_list_BookingTour   - space_pta_list_ContractDocuments   - space_pta_list_ContractTemplate   - space_pta_list_Contracts_Management   - space_pta_list_Coupon_DB   - space_pta_list_CurrencyDB   - space_pta_list_CustomerDB   - space_pta_list_Discount_Record   - space_pta_list_End_Drop_Record   - space_pta_list_Field_Db   - space_pta_list_KPI_SaleSpaceDB   - space_pta_list_KPI_Space_SPL   - space_pta_list_Payment_Record   - space_pta_list_Payment_Tracking   - space_pta_list_PnL_Records   - space_pta_list_Renting_Records   - space_pta_list_Space_Product_DB   - space_pta_list_Value_Contract_Tags   - space_pta_list_Value_Payment_Methods   - space_pta_list_Value_UTM   - space_pta_list_administrationProcessDB   - space_pta_list_invoiceRecords   - space_pta_list_paymentDetails   - space_pta_list_provincesDataset   - space_pta_list_representativeDB   - space_pta_site 
+
 - 21:38:03 | PaymentTracking
   → first commit 
 
