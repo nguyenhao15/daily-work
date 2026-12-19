@@ -1,5 +1,8 @@
 ### 2026-12-19
 
+- 14:28:50 | PowerPlatforms
+  → fix: Update coauthoring guidelines and enhance standards for Canvas Apps 
+
 - 11:27:00 | PowerPlatforms
   → feat: Add new workflow and environment variable definitions for Asset Management - Introduced a new workflow for writing events in Asset Management. - Added multiple environment variable definitions related to asset events, field definitions, license assignments, license records, mail templates, manager group members, manager groups, stock balance, template fields, templates, and value lists. - Established standards for canvas apps, forms, layouts, UI design, data loading, and Power Automate flows. - Implemented mandatory progress tracking and error learning protocols. - Created a task orchestration router to guide developers on required reading before task execution. 
 
