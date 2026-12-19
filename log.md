@@ -1,3 +1,10 @@
+### 2026-12-20
+
+- 00:09:01 | PowerPlatforms
+  → Add new workflows for payment tracking and PnL allocation - Created PTA_HandlePaidTrack workflow with associated JSON definition. - Added PTA_HandlePnL_OnPaymentDetailCreated workflow for handling payment detail creation. - Introduced environment variable definition for SharePoint list workflow. - Updated data-loading standards to improve bulk write practices in PowerApps. 
+
+---
+
 ### 2026-12-19
 
 - 14:31:09 | PowerPlatforms
