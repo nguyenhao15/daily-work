@@ -1,5 +1,8 @@
 ### 2026-12-20
 
+- 09:38:32 | PowerPlatforms
+  → Add new workflow for generating payment preview report and update solution configuration - Added new RootComponent in Solution.xml for the payment preview report workflow. - Created PTA_Get_PreviewReport workflow JSON file to handle report generation logic. - Added corresponding XML data file for the new workflow. - Introduced UX guidance and patterns for Canvas App forms in SKILL.md. - Documented SharePoint list provisioning process in SKILL.md. - Included UX guidance for error messaging and navigation in SKILL.md. - Updated skills.template.json to include new sharepoint-list-provisioning skill. 
+
 - 00:09:01 | PowerPlatforms
   → Add new workflows for payment tracking and PnL allocation - Created PTA_HandlePaidTrack workflow with associated JSON definition. - Added PTA_HandlePnL_OnPaymentDetailCreated workflow for handling payment detail creation. - Introduced environment variable definition for SharePoint list workflow. - Updated data-loading standards to improve bulk write practices in PowerApps. 
 
