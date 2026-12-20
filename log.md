@@ -1,5 +1,8 @@
 ### 2026-12-20
 
+- 19:48:01 | PowerPlatforms
+  → Update Authority Space App components and workflows - Updated DocumentUri.msapp to reflect changes in the app. - Modified Customizations.xml to update OrganizationVersion and CRMServerServiceabilityVersion. - Changed Solution.xml to reflect new versioning and updated email address for the publisher. - Refactored ASA_GIVE_ACCESS_TO_APP workflow JSON to improve connection handling and parameter usage. - Updated workflow state and status codes in ASA_GIVE_ACCESS_TO_APP data XML. 
+
 - 19:42:40 | PowerPlatforms
   → Add new environment variable definitions and values for various schemas - Created environment variable definitions and values for:   - space_list_TransportRecords   - space_list_ValueAttributeType   - space_list__MaintenanceAssignList   - space_list_so_siteConfigItemList   - space_pta_list_administrationProcessDB   - space_pta_list_workflow   - space_pta_site   - space_site_AssetInfomation   - space_site_AssetManagement   - space_site_MaintenanceRequest - Updated settings template with new environment variables and connection references. 
 
