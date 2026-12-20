@@ -1,3 +1,10 @@
+### 2026-12-21
+
+- 05:23:41 | PowerPlatforms
+  → feat: Update PTA_DiscountApproval workflow to use manual trigger and enhance approval logic - Removed unnecessary connection references for Dataverse. - Introduced manual trigger with a new schema for approval results. - Simplified approval handling logic and added checks for workflow completion. - Enhanced email notifications with HTML formatting for better presentation. - Added error handling responses for failed workflows. feat: Add new PTA_Workflow_SyncToApproval workflow - Created a new workflow to sync approval status to Dataverse. - Implemented logic to check if the workflow should sync based on approval status. - Added error handling for failed sync operations. - Defined connection references for SharePoint and Dataverse. chore: Add XML metadata for PTA_Workflow_SyncToApproval workflow 
+
+---
+
 ### 2026-12-20
 
 - 19:48:01 | PowerPlatforms
