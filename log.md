@@ -1,5 +1,8 @@
 ### 2026-12-20
 
+- 19:42:40 | PowerPlatforms
+  → Add new environment variable definitions and values for various schemas - Created environment variable definitions and values for:   - space_list_TransportRecords   - space_list_ValueAttributeType   - space_list__MaintenanceAssignList   - space_list_so_siteConfigItemList   - space_pta_list_administrationProcessDB   - space_pta_list_workflow   - space_pta_site   - space_site_AssetInfomation   - space_site_AssetManagement   - space_site_MaintenanceRequest - Updated settings template with new environment variables and connection references. 
+
 - 16:28:48 | PowerPlatforms
   → Enhance workflows with environment parameterization and improve email handling - Added new environment parameter (ENV) to multiple workflows for better environment management. - Updated email handling logic in workflows to dynamically assign requester and approver emails based on the environment. - Refactored discount approval workflows to ensure consistent handling of approval results and notifications. - Introduced new actions to retrieve contract, customer, and renting records in the contract approval workflow. - Improved attachment handling and notification messages in discount approval workflows. - Standardized input controls across forms to use classic controls for consistent behavior and styling. 
 
