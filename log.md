@@ -1,5 +1,8 @@
 ### 2026-12-20
 
+- 16:28:48 | PowerPlatforms
+  → Enhance workflows with environment parameterization and improve email handling - Added new environment parameter (ENV) to multiple workflows for better environment management. - Updated email handling logic in workflows to dynamically assign requester and approver emails based on the environment. - Refactored discount approval workflows to ensure consistent handling of approval results and notifications. - Introduced new actions to retrieve contract, customer, and renting records in the contract approval workflow. - Improved attachment handling and notification messages in discount approval workflows. - Standardized input controls across forms to use classic controls for consistent behavior and styling. 
+
 - 09:38:32 | PowerPlatforms
   → Add new workflow for generating payment preview report and update solution configuration - Added new RootComponent in Solution.xml for the payment preview report workflow. - Created PTA_Get_PreviewReport workflow JSON file to handle report generation logic. - Added corresponding XML data file for the new workflow. - Introduced UX guidance and patterns for Canvas App forms in SKILL.md. - Documented SharePoint list provisioning process in SKILL.md. - Included UX guidance for error messaging and navigation in SKILL.md. - Updated skills.template.json to include new sharepoint-list-provisioning skill. 
 
