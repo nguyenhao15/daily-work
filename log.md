@@ -1,5 +1,8 @@
 ### 2026-12-22
 
+- 05:06:44 | PowerPlatforms
+  → feat: Add invoice logic documentation outlining architecture, workflows, and data sources for PaymentTrackingSystem 
+
 - 05:03:12 | PowerPlatforms
   → feat: Update canvas app standards to discourage use of modifyButtonGalleryComponent and clarify required inputs for CanvasComponent instances 
 
