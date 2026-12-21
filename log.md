@@ -1,3 +1,10 @@
+### 2026-12-22
+
+- 05:03:12 | PowerPlatforms
+  → feat: Update canvas app standards to discourage use of modifyButtonGalleryComponent and clarify required inputs for CanvasComponent instances 
+
+---
+
 ### 2026-12-21
 
 - 20:24:48 | PowerPlatforms
