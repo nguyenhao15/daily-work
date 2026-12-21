@@ -1,5 +1,8 @@
 ### 2026-12-21
 
+- 20:24:48 | PowerPlatforms
+  → Refactor workflow JSON and XML files for PTA_HandlePaidTrack and PTA_HandlePnL_OnPaymentDetailCreated - Added missing newline at the end of JSON files for PTA_HandlePaidTrack and PTA_HandlePnL_OnPaymentDetailCreated. - Updated XML declaration in the corresponding data XML files to ensure proper encoding. - Modified default values for SharePoint list GUIDs in PTA_HandlePnL_OnPaymentDetailCreated workflow. - Enhanced the structure of the PTA_HandlePnL_OnPaymentDetailCreated workflow by adding metadata and conditions for better clarity and functionality. - Included templateName field in multiple workflow JSON files for consistency. - Updated environment variable definition for space_pta_list_workflow with a new default value. 
+
 - 05:23:41 | PowerPlatforms
   → feat: Update PTA_DiscountApproval workflow to use manual trigger and enhance approval logic - Removed unnecessary connection references for Dataverse. - Introduced manual trigger with a new schema for approval results. - Simplified approval handling logic and added checks for workflow completion. - Enhanced email notifications with HTML formatting for better presentation. - Added error handling responses for failed workflows. feat: Add new PTA_Workflow_SyncToApproval workflow - Created a new workflow to sync approval status to Dataverse. - Implemented logic to check if the workflow should sync based on approval status. - Added error handling for failed sync operations. - Defined connection references for SharePoint and Dataverse. chore: Add XML metadata for PTA_Workflow_SyncToApproval workflow 
 
