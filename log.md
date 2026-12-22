@@ -1,3 +1,10 @@
+### 2026-12-23
+
+- 05:05:46 | PowerPlatforms
+  → Add detailed specifications for Payment and Deposit processing and SharePoint Lists schema - Introduced a comprehensive document outlining the payment declaration flow, cache recalculation, and refund processes in the Payment Tracking system. - Added specifications for handling deposits, holds, and compensation, including test cases for various scenarios. - Created a new document detailing the schema for nine SharePoint lists, including data types, indexing, and permissions for each table. 
+
+---
+
 ### 2026-12-22
 
 - 05:06:44 | PowerPlatforms
