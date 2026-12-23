@@ -1,3 +1,10 @@
+### 2026-12-24
+
+- 05:31:08 | PowerPlatforms
+  → Add workflows for verifying caller and writing audit logs - Created PTA_V2_Child_VerifyCaller workflow to validate caller's email and role against SharePoint lists. - Implemented PTA_V2_Child_WriteAuditLog workflow to log actions performed on contracts. - Refactored PTA_V2_CreateContract workflow to utilize new verification and logging workflows, enhancing modularity and readability. - Removed redundant compose actions and replaced them with structured payloads for better data handling. 
+
+---
+
 ### 2026-12-23
 
 - 21:33:42 | PowerPlatforms
