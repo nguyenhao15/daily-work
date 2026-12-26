@@ -1,5 +1,8 @@
 ### 2026-12-26
 
+- 22:20:08 | mindx
+  → feat: implement access control for business units in SecurityRepoUtil and update related services 
+
 - 21:58:22 | mindx
   → feat: refactor PaymentContract to use Long instead of UUID for identifiers and add idempotencyKey 
 
