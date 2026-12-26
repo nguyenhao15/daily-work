@@ -1,3 +1,10 @@
+### 2026-12-26
+
+- 21:33:03 | mindx
+  → feat: add payment tracking contract module - Implement contract entity, repository, service, controller, DTOs, mapper, enums, permissions, and exception handling - Add PAYMENT_TRACKING to ModuleEnum - Add V1__create_payment_contract.sql migration and unit tests for PaymentContractServiceImpl - Remove legacy CRM Contract entity - Update application.properties 
+
+---
+
 ### 2026-12-24
 
 - 05:31:08 | PowerPlatforms
