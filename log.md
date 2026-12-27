@@ -1,5 +1,8 @@
 ### 2026-12-27
 
+- 11:23:47 | PersonalTracking
+  → fix(wallet): filter out deleted wallets in getUnSyncedWallets method 
+
 - 09:56:19 | mindx
   → feat: integrate ComboboxComponent for module and action type selection in ProcessNodeActionsPanel and DepartmentRoutingToolbar; enhance SingleCombobox for better accessibility and styling 
 
