@@ -1,5 +1,8 @@
 ### 2026-12-27
 
+- 09:09:11 | mindx
+  → refactor: remove ManualRoutingStrategy and update related classes - Deleted ManualRoutingStrategy class and its implementation. - Refactored imports in ProcessTaskInfoDto, ProcessTaskRequestDto, and ProcessTaskEntity to use new enums. - Updated ProcessTaskService interface and its implementation to include new methods for task completion and cancellation. - Introduced new event classes for workflow actions and transitions. - Removed CriteriaRuleEvaluator and its implementation due to redundancy. - Updated ProcessAssignConfigRepository and ProcessTaskRepository to remove unused methods. - Added AssignTypeEnum for better task assignment handling. - Removed associated tests for CriteriaRuleEvaluator. 
+
 - 09:00:22 | mindx
   → Refactor PaymentContractServiceImpl to use ContractValidationHelper for validation and normalization; remove unused dependencies and methods. Add new repository for ProcessNodeAction and update related tests. Enhance DepartmentRoutingRepository with active rule query. Implement unit tests for new workflow process features and ensure existing functionality is preserved. 
 
