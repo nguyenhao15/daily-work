@@ -1,5 +1,8 @@
 ### 2026-12-27
 
+- 19:29:38 | mindx
+  → refactor(hr-fe): format imports and set form mode to 'onBlur' in EmployeeForm 
+
 - 17:57:41 | mindx
   → feat(auth): enhance OTP request handling in axios client to avoid authorization header for OTP requests 
 
