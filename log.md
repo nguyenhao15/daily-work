@@ -1,5 +1,8 @@
 ### 2026-12-27
 
+- 17:57:41 | mindx
+  → feat(auth): enhance OTP request handling in axios client to avoid authorization header for OTP requests 
+
 - 17:48:33 | mindx
   → feat(auth): implement OTP authentication flow with email verification - Add OtpAuthenticationPrincipal to represent authenticated users with OTP. - Create OtpTokenFilter to handle OTP token validation and authentication. - Introduce SecureCredentialGenerator for generating temporary passwords and OTPs. - Update application properties to include OTP configuration settings. - Implement OtpAuthService with methods for initiating and verifying OTP login. - Add tests for OtpAuthService to ensure correct OTP handling and rate limiting. - Enhance UserServiceImpl to support OTP-based login and account creation. - Create frontend components for OTP verification and resend functionality. - Update API actions and hooks to support OTP login flow. - Modify LoginPage to handle OTP challenges and display appropriate UI. 
 
