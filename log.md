@@ -1,5 +1,8 @@
 ### 2026-12-27
 
+- 09:41:35 | mindx
+  → feat: implement workflow process management features - Add hooks for managing workflow processes including fetching, creating, updating, and deleting processes. - Introduce context and state management for workflow process workspace. - Create new pages and components for department routing and workflow builder. - Define types and schemas for workflow processes, transitions, and department routing. - Implement utility functions for building canvas graphs for workflow visualization. - Update API endpoints for workflow process interactions. 
+
 - 09:09:11 | mindx
   → refactor: remove ManualRoutingStrategy and update related classes - Deleted ManualRoutingStrategy class and its implementation. - Refactored imports in ProcessTaskInfoDto, ProcessTaskRequestDto, and ProcessTaskEntity to use new enums. - Updated ProcessTaskService interface and its implementation to include new methods for task completion and cancellation. - Introduced new event classes for workflow actions and transitions. - Removed CriteriaRuleEvaluator and its implementation due to redundancy. - Updated ProcessAssignConfigRepository and ProcessTaskRepository to remove unused methods. - Added AssignTypeEnum for better task assignment handling. - Removed associated tests for CriteriaRuleEvaluator. 
 
