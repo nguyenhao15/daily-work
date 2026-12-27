@@ -1,5 +1,8 @@
 ### 2026-12-27
 
+- 09:56:19 | mindx
+  → feat: integrate ComboboxComponent for module and action type selection in ProcessNodeActionsPanel and DepartmentRoutingToolbar; enhance SingleCombobox for better accessibility and styling 
+
 - 09:49:09 | mindx
   → feat: enhance DepartmentRoutingServiceImpl to normalize input values and update related tests; improve frontend components with better state handling and accessibility features 
 
