@@ -1,5 +1,8 @@
 ### 2026-12-27
 
+- 20:09:15 | PersonalTracking
+  → chore: update .gitignore to include .ipa files and fix package.json formatting 
+
 - 19:29:38 | mindx
   → refactor(hr-fe): format imports and set form mode to 'onBlur' in EmployeeForm 
 
