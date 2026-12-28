@@ -1,3 +1,10 @@
+### 2026-12-29
+
+- 05:17:36 | mindx
+  → refactor(EmployeeDirectoryTable): improve code formatting and enhance loading spinner display 
+
+---
+
 ### 2026-12-28
 
 - 21:57:21 | mindx
