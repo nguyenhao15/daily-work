@@ -1,3 +1,10 @@
+### 2026-12-28
+
+- 21:43:12 | mindx
+  → feat: add Flyway dependencies and configure migration settings; refactor department and position forms for improved structure and accessibility 
+
+---
+
 ### 2026-12-27
 
 - 20:19:23 | PersonalTracking
