@@ -1,5 +1,8 @@
 ### 2026-12-29
 
+- 23:10:14 | PersonalTracking
+  → feat(expense): add subscription module exports to expense index 
+
 - 21:15:47 | mindx
   → docs: add AGENTS.md for automated phase review and PR workflow guidelines 
 
