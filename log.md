@@ -1,5 +1,8 @@
 ### 2026-12-29
 
+- 19:48:49 | mindx
+  → feat(router): add modular router architecture design specification 
+
 - 05:17:36 | mindx
   → refactor(EmployeeDirectoryTable): improve code formatting and enhance loading spinner display 
 
