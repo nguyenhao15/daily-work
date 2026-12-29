@@ -1,5 +1,8 @@
 ### 2026-12-29
 
+- 21:15:47 | mindx
+  → docs: add AGENTS.md for automated phase review and PR workflow guidelines 
+
 - 19:48:49 | mindx
   → feat(router): add modular router architecture design specification 
 
