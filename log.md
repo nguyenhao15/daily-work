@@ -1,3 +1,10 @@
+### 2026-12-30
+
+- 22:15:46 | mindx
+  → docs(rules): capture modal sticky footer, multi-select reset, CTA parity, and schema text globs 
+
+---
+
 ### 2026-12-29
 
 - 23:10:14 | PersonalTracking
