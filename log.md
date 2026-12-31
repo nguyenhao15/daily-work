@@ -1,3 +1,10 @@
+### 2026-12-31
+
+- 23:24:35 | mindx
+  → docs: add ARCHITECT_INDEX line-range map 
+
+---
+
 ### 2026-12-30
 
 - 22:15:46 | mindx
