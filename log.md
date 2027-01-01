@@ -1,5 +1,8 @@
 ### 2027-01-01
 
+- 23:22:02 | mindx
+  → refactor: remove obsolete skills and documentation files - Deleted `run-workflow` skill documentation as it is no longer needed. - Removed `gen-skills` and `module-boundary-protection` skills due to redundancy. - Cleaned up `writing-guidelines` skill and related references. - Updated `development-guide.md` to reflect changes in frontend review processes. - Adjusted `FORM_ARCHITECTURE.md` and `MODULE_IMPORT_EXPORT_GUIDELINES.md` for clarity and consistency. - Refined `SCHEMA_ARCHITECTURE.md` to include new entity file structure rules. - Enhanced `ActionConfigSelector`, `ActionDefineList`, and `WorkFlowDefineList` components by optimizing state management. - Removed unnecessary imports in `EdgeConfigModal.tsx` for cleaner code. 
+
 - 23:03:33 | gate-test
   → init 
 
