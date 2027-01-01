@@ -1,5 +1,8 @@
 ### 2027-01-01
 
+- 16:26:38 | PersonalTracking
+  → fix(review): send deleted wallets on pull, track asset sync migration Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com> 
+
 - 16:24:05 | PersonalTracking
   → feat(sync): sync assets, savings, investments and asset transactions Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com> 
 
