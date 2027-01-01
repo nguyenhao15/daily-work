@@ -1,5 +1,8 @@
 ### 2027-01-01
 
+- 16:34:23 | PersonalTracking
+  → feat(rules): add mobile-specific paths and update symlinks for Claude rules and skills 
+
 - 16:26:38 | PersonalTracking
   → fix(review): send deleted wallets on pull, track asset sync migration Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com> 
 
