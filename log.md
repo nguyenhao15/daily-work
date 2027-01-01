@@ -1,5 +1,8 @@
 ### 2027-01-02
 
+- 00:43:22 | mindx
+  → feat(settings): add settings.json to exclude specific markdown files from Claude processing 
+
 - 00:41:02 | mindx
   → Refactor learn skill documentation for clarity and consistency; update AGENTS.md and CLAUDE.md with new command handling guidelines; create DOCUMENT_INDEX.md for improved document navigation; revise ARCHITECT_INDEX.md for better readability and accuracy. 
 
