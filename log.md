@@ -1,5 +1,8 @@
 ### 2027-01-01
 
+- 16:38:19 | PersonalTracking
+  → feat(db): run asset sync migration with Flyway Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com> 
+
 - 16:34:23 | PersonalTracking
   → feat(rules): add mobile-specific paths and update symlinks for Claude rules and skills 
 
