@@ -1,5 +1,8 @@
 ### 2027-01-01
 
+- 17:32:09 | PersonalTracking
+  → feat(ci): add TestFlight deployment workflow and update eas.json for production environment refactor(readwise): remove QuoteWidget and related services from the project 
+
 - 16:42:54 | PersonalTracking
   → fix(mobile): rename assetSync.db so Metro resolves it as source Metro lists .db as an asset extension, so './assetSync.db' was looked up as a SQLite asset and the iOS bundle failed. Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> 
 
