@@ -1,5 +1,8 @@
 ### 2027-01-01
 
+- 16:42:54 | PersonalTracking
+  → fix(mobile): rename assetSync.db so Metro resolves it as source Metro lists .db as an asset extension, so './assetSync.db' was looked up as a SQLite asset and the iOS bundle failed. Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> 
+
 - 16:42:45 | PersonalTracking
   → fix(mobile): rename assetSync.db so Metro resolves it as source Metro lists .db as an asset extension, so './assetSync.db' was looked up as a SQLite asset and the iOS bundle failed. Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> 
 
