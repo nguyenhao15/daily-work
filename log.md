@@ -1,6 +1,9 @@
 ### 2027-01-02
 
 - 13:26:44 | mindx
+  → feat(maintenance): add CLOSED outcome and send REWORK to the manager Align the plan, builder guide and engine doc with the drawn diagram. Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com> 
+
+- 13:26:44 | mindx
   → feat(web): submit maintenance workflow tasks from ticket detail Send flat, edited-only fields on ticket PUT and replace the missing available-actions call with buttons built from the current node's transitions. Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com> 
 
 - 13:26:44 | mindx
