@@ -1,6 +1,9 @@
 ### 2027-01-02
 
 - 17:18:20 | mindx
+  → chore: record the server-searched picker lesson Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com> 
+
+- 17:18:20 | mindx
   → feat(web): configure node approvers in the workflow builder Add the approver list and form to the node action panel, with person, department and position pickers and an effective period in Vietnam time. The employee picker now searches on the server, and error retry buttons no longer submit a surrounding form. Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com> 
 
 - 16:32:53 | mindx
