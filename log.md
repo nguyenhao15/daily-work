@@ -1,5 +1,8 @@
 ### 2027-01-02
 
+- 09:40:45 | mindx
+  → chore(agents): check view file line limit in review gate and trim agent rules - review-gate.sh fails a web view file that newly exceeds the line limit;   add scripts/test-review-gate.sh - load only the rules and skills that match a change - keep the line limit statement in STYLES.md only - separate the Claude and Antigravity review processes Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com> 
+
 - 09:17:33 | repo
   → base 
 
