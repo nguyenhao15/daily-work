@@ -1,5 +1,8 @@
 ### 2027-01-02
 
+- 11:06:29 | mindx
+  → Add WorkflowNodeVisitFlowTest and enhance WorkflowProcessEngineImplTest - Introduced WorkflowNodeVisitFlowTest to validate workflow node visit logic with various approval modes and transitions. - Updated WorkflowProcessEngineImplTest to reflect changes in transition context codes and ensure accurate event publishing. - Added documentation reference for engine target design in DOCUMENT_INDEX.md. - Removed empty CLAUDE.md file from new-frontend. 
+
 - 10:12:36 | mindx
   → fix(maintenance): wire workflow events and assign each step - start and complete the MAINTENANCE workflow through WorkflowProcessItemEvent - assign each of the 5 steps; ignore client branch and assignee overrides - PUT keeps omitted fields, cannot change status of a ticket with a workflow - ticket creation now fails without a PUBLISHED MAINTENANCE workflow - update engine guide, rules and add the 5-step plan The web PUT payload still does not match the endpoint; fix before release. Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com> 
 
