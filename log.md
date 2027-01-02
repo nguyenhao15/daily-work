@@ -1,5 +1,8 @@
 ### 2027-01-02
 
+- 11:12:28 | mindx
+  → feat: add payment tracking contract module - Implement contract entity, repository, service, controller, DTOs, mapper, enums, permissions, and exception handling - Add PAYMENT_TRACKING to ModuleEnum - Add V1__create_payment_contract.sql migration and unit tests for PaymentContractServiceImpl - Remove legacy CRM Contract entity - Update application.properties 
+
 - 11:06:29 | mindx
   → Add WorkflowNodeVisitFlowTest and enhance WorkflowProcessEngineImplTest - Introduced WorkflowNodeVisitFlowTest to validate workflow node visit logic with various approval modes and transitions. - Updated WorkflowProcessEngineImplTest to reflect changes in transition context codes and ensure accurate event publishing. - Added documentation reference for engine target design in DOCUMENT_INDEX.md. - Removed empty CLAUDE.md file from new-frontend. 
 
