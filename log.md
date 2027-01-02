@@ -1,5 +1,8 @@
 ### 2027-01-02
 
+- 18:46:40 | mindx
+  → feat(admin): let admins view the app as another user, read-only An admin can start a 30-minute view from user management. The backend blocks every write by default and records each start in impersonationLog. Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com> 
+
 - 17:18:20 | mindx
   → chore: record the server-searched picker lesson Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com> 
 
