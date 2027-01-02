@@ -1,6 +1,9 @@
 ### 2027-01-02
 
 - 16:32:53 | mindx
+  → chore: record review lessons and the business time zone rule Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com> 
+
+- 16:32:53 | mindx
   → feat(workflow): configure fixed approvers per node action Add the ASSIGN_APPROVER action type, the process_node_approver table with an effective period, its admin API and publish check. Approvers are added to the module's assignees, one task per person. A routing rule without staff now assigns the department manager. Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com> 
 
 - 16:14:50 | mindx
