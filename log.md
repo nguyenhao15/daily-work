@@ -1,5 +1,8 @@
 ### 2027-01-02
 
+- 18:56:06 | mindx
+  → feat(maintenance): take approvers from the workflow configuration Maintenance no longer names the SPACE manager for review steps; the nodes' configured approvers are the only source. Every environment needs them set up before this runs, otherwise tickets cannot be created. Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com> 
+
 - 18:46:40 | mindx
   → chore: record the impersonation review lessons Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com> 
 
