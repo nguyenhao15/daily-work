@@ -1,5 +1,8 @@
 ### 2027-01-02
 
+- 13:26:44 | mindx
+  → docs(maintenance): plan the web phase and add the workflow builder guide Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com> 
+
 - 11:49:57 | mindx
   → feat: Add workflow admin permissions and enhance transition controller - Implemented @PreAuthorize annotations for admin-only access on workflow process transition endpoints. - Created WorkflowPermissions class to centralize permission expressions. - Updated WorkflowProcessTransitionController to enforce admin permissions on create, update, soft delete, and hard delete operations. - Enhanced unit tests to cover new permission checks and workflow logic. - Updated documentation to reflect changes in workflow plan and task submission requirements. 
 
