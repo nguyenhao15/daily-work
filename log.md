@@ -1,5 +1,8 @@
 ### 2027-01-02
 
+- 10:12:36 | mindx
+  → fix(maintenance): wire workflow events and assign each step - start and complete the MAINTENANCE workflow through WorkflowProcessItemEvent - assign each of the 5 steps; ignore client branch and assignee overrides - PUT keeps omitted fields, cannot change status of a ticket with a workflow - ticket creation now fails without a PUBLISHED MAINTENANCE workflow - update engine guide, rules and add the 5-step plan The web PUT payload still does not match the endpoint; fix before release. Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com> 
+
 - 09:40:45 | mindx
   → chore(agents): check view file line limit in review gate and trim agent rules - review-gate.sh fails a web view file that newly exceeds the line limit;   add scripts/test-review-gate.sh - load only the rules and skills that match a change - keep the line limit statement in STYLES.md only - separate the Claude and Antigravity review processes Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com> 
 
