@@ -1,5 +1,8 @@
 ### 2027-01-02
 
+- 11:49:57 | mindx
+  → feat: Add workflow admin permissions and enhance transition controller - Implemented @PreAuthorize annotations for admin-only access on workflow process transition endpoints. - Created WorkflowPermissions class to centralize permission expressions. - Updated WorkflowProcessTransitionController to enforce admin permissions on create, update, soft delete, and hard delete operations. - Enhanced unit tests to cover new permission checks and workflow logic. - Updated documentation to reflect changes in workflow plan and task submission requirements. 
+
 - 11:29:36 | mindx
   → feat: Enhance workflow process validation and error handling - Added new error code `INVALID_WORKFLOW_DIAGRAM` to `WorkflowErrorCode` for better error categorization. - Implemented `WorkflowDiagramProblem` and `WorkflowDiagramValidator` to validate workflow diagrams before publishing. - Updated `WorkflowProcessFacade` to check diagram validity during updates and publishing. - Enhanced `ProcessNodeRepository` with a method to find non-deleted nodes by process ID and type. - Added tests for workflow diagram validation and publishing scenarios, ensuring proper error handling for invalid diagrams. - Updated documentation to reflect changes in workflow engine design and validation processes. 
 
