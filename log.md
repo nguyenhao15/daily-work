@@ -1,6 +1,9 @@
 ### 2027-01-02
 
 - 13:26:44 | mindx
+  → chore: align the modal layout rule for web forms Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com> 
+
+- 13:26:44 | mindx
   → fix(web): add the close-ticket button and keep task dialog actions visible Also make the technician error match its field label. Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com> 
 
 - 13:26:44 | mindx
