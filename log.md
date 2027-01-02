@@ -1,6 +1,9 @@
 ### 2027-01-02
 
 - 13:26:44 | mindx
+  → fix(web): add the close-ticket button and keep task dialog actions visible Also make the technician error match its field label. Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com> 
+
+- 13:26:44 | mindx
   → feat(maintenance): add CLOSED outcome and send REWORK to the manager Align the plan, builder guide and engine doc with the drawn diagram. Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com> 
 
 - 13:26:44 | mindx
