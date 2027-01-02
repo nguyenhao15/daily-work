@@ -1,5 +1,8 @@
 ### 2027-01-02
 
+- 16:14:50 | mindx
+  → fix(audit): write audit logs after commit and widen module check constraints An audit with module WORKFLOW violated audits_module_check and broke the session, so creating a maintenance ticket failed. Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com> 
+
 - 13:26:44 | mindx
   → chore: align the modal layout rule for web forms Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com> 
 
